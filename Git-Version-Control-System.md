@@ -13,8 +13,39 @@ source: https://stackoverflow.com/questions/7212740/why-git-is-called-a-distribu
 for more information read [Distributed revision control](http://en.wikipedia.org/wiki/Distributed_version_control_system) on wikipedia. 
 
 ## Download & Install git
+For Linux visit: 
 
+https://git-scm.com/download/linux
+
+For Windows visit: 
+
+https://git-scm.com/download/win
+
+For Mac OS visit:
+
+https://git-scm.com/download/mac
 
 ## Basic shell bash commands
 
+The few basic shell commands which a novice must know are as follows.
+
+To make a new directory use:
+ 
+$mkdir myRepo  
+
+To enter a new directory go the directory in which that directory is residing using: 
+
+$cd name-of-your-directory
+
+To list all the files and folder in the current directory:
+
+$ls
+
+To know the complete path of the present working directory:
+
+$pwd  
+
+ 
+ 
+ 
 
