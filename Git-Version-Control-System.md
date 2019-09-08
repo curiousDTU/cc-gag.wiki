@@ -31,19 +31,19 @@ The few basic shell commands which a novice must know are as follows.
 
 To make a new directory use:
  
-$mkdir name-of-your-directory  
+**$mkdir name-of-your-directory** 
 
 To enter a new directory go the directory in which that directory is residing using: 
 
-$cd name-of-your-directory
+**$cd name-of-your-directory**
 
 To list all the files and folder in the current directory:
 
-$ ls
+**$ ls**
 
 To know the complete path of the present working directory:
 
-$ pwd  
+**$ pwd** 
 
  
  
